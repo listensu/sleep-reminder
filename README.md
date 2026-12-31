@@ -71,7 +71,7 @@ v0.5.0 提供便携版和安装版。[查看发布说明](https://github.com/lis
 
 ## 界面字体
 
-推荐使用**苹方简体（PingFang SC）**或 **MiSans**。选择「自动（优先苹方）」时，程序依次尝试苹方、MiSans、Noto Sans SC、微软雅黑 UI 和系统默认字体。
+推荐使用 **苹方简体**（PingFang SC）或 **MiSans**。选择「自动（优先苹方）」时，程序依次尝试苹方、MiSans、Noto Sans SC、微软雅黑 UI 和系统默认字体。
 
 | 字体 | 下载 |
 | --- | --- |
