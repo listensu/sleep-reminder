@@ -1,6 +1,6 @@
 # 早睡提醒 v0.5.0 · Windows x64
 
-从 [GitHub Releases](https://github.com/listensu/sleep-reminder/releases/latest) 下载 Windows x64 安装包。同页提供 SHA-256 校验文件。安装包未签名，Windows 可能显示发布者或 SmartScreen 提示。
+从 [GitHub Releases](https://github.com/listensu/sleep-reminder/releases/latest) 下载 Windows x64 便携版 ZIP 或安装版 EXE，同页提供 SHA-256 校验文件。程序未签名，Windows 可能显示发布者或 SmartScreen 提示。
 
 ## C# 桌面版
 
@@ -23,7 +23,7 @@
 
 ### 启动与使用
 
-- **便携版 ZIP**。按下方「开发与打包」生成后，完整解压并双击 `一键打开.bat`，或在 PowerShell 运行 `./run.ps1`。包内包含 .NET 和 WinUI 运行时。
+- **[便携版 ZIP](https://github.com/listensu/sleep-reminder/releases/download/v0.5.0/SleepReminder-0.5.0-Portable-win-x64.zip)**。完整解压后，打开 `sleep-reminder` 文件夹，双击 `SleepReminder.WinUI.exe`。包内包含 .NET 和 WinUI 运行时，请保留同目录中的 DLL 和资源文件。
 - **安装版 EXE**。从安装包安装后，在开始菜单搜索“早睡提醒”。安装器检测到缺少 .NET 11 时，会在完成页提供下载选项。保留勾选并点“完成”即可打开微软页面。选择 **.NET Runtime 11 的 Windows x64 安装程序**，装完再打开早睡提醒。[微软 .NET 11 下载](https://dotnet.microsoft.com/zh-cn/download/dotnet/11.0)
 
 - 选择小时和分钟，开启每日提醒并保存。勾选“周末使用不同的就寝时间”可单独设置周六和周日。按就寝当天选择计划，周五晚上过 0 点后是周六。
@@ -51,7 +51,7 @@
 ```powershell
 ./test.ps1
 ./winui/build.ps1
-./tools/package.ps1 ../sleep-reminder-v0.5.0-win-x64.zip
+./tools/package.ps1 -Portable
 ./winui/build-installer.ps1 -CompilerPath "<ISCC.exe 的绝对路径>"
 ```
 

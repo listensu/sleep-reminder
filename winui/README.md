@@ -6,7 +6,7 @@
 
 需要 .NET 11 SDK。构建脚本使用系统 SDK。如果仓库旁已有本地 SDK 和依赖缓存，脚本会自动加载。首次构建需要从 NuGet 还原依赖。
 
-在本目录执行 `./build.ps1`，输出位于 `artifacts/win-x64/`。可加 `-OutputDirectory` 指定独立验证目录。发布脚本会补齐 XBF 和 PRI 资源。修改源码后需重新构建。若已提供发布版，双击上级目录的 `一键打开.bat` 即可直接启动。
+在本目录执行 `./build.ps1`，输出位于 `artifacts/win-x64/`。可加 `-OutputDirectory` 指定独立验证目录。发布脚本会补齐 XBF 和 PRI 资源。修改源码后需重新构建。构建后可双击输出目录里的 `SleepReminder.WinUI.exe`，也可运行 `../tools/package.ps1 -Portable` 生成可直接启动的便携 ZIP。
 
 使用 `./build-installer.ps1 -CompilerPath "<ISCC.exe 的绝对路径>"` 可生成安装器，需 Inno Setup 7。脚本使用 `build.ps1 -ExternalDotNet` 生成安装版文件。安装完成时检测 .NET 11 Runtime x64，并在缺少时提供微软下载链接。
 
