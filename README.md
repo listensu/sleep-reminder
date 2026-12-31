@@ -1,6 +1,6 @@
 # 早睡提醒 v0.5.0 · Windows x64
 
-从 [GitHub Releases](https://github.com/listensu/sleep-reminder/releases/latest) 下载 Windows x64 便携版 ZIP 或安装版 EXE，同页提供 SHA-256 校验文件。程序未签名，Windows 可能显示发布者或 SmartScreen 提示。
+从 [GitHub Releases](https://github.com/listensu/sleep-reminder/releases/latest) 下载 Windows x64 便携版 ZIP 或安装版 EXE。发布页提供 SHA-256 校验文件。程序未签名，Windows 可能显示发布者或 SmartScreen 提示。
 
 ## C# 桌面版
 
@@ -23,8 +23,8 @@
 
 ### 启动与使用
 
-- **[便携版 ZIP](https://github.com/listensu/sleep-reminder/releases/download/v0.5.0/SleepReminder-0.5.0-Portable-win-x64.zip)**。完整解压后，打开 `sleep-reminder` 文件夹，双击 `SleepReminder.WinUI.exe`。包内包含 .NET 和 WinUI 运行时，请保留同目录中的 DLL 和资源文件。
-- **安装版 EXE**。从安装包安装后，在开始菜单搜索“早睡提醒”。安装器检测到缺少 .NET 11 时，会在完成页提供下载选项。保留勾选并点“完成”即可打开微软页面。选择 **.NET Runtime 11 的 Windows x64 安装程序**，装完再打开早睡提醒。[微软 .NET 11 下载](https://dotnet.microsoft.com/zh-cn/download/dotnet/11.0)
+- **[便携版 ZIP](https://github.com/listensu/sleep-reminder/releases/download/v0.5.0/SleepReminder-0.5.0-Portable-win-x64.zip)**。完整解压 ZIP 后，打开 `sleep-reminder` 文件夹，双击 `SleepReminder.WinUI.exe`。便携版自带 .NET 11 运行时和 Windows App SDK 组件。请保留 EXE 同目录的 DLL 和资源文件。
+- **安装版 EXE**。安装完成后，从开始菜单打开「早睡提醒」。如果电脑缺少 .NET 11 运行时，安装器会在完成页勾选微软下载选项。点击「完成」即可打开[微软 .NET 11 下载页](https://dotnet.microsoft.com/zh-cn/download/dotnet/11.0)。选择 **.NET Runtime 11 的 Windows x64 安装程序**，装好后再打开早睡提醒。
 
 - 选择小时和分钟，开启每日提醒并保存。勾选“周末使用不同的就寝时间”可单独设置周六和周日。按就寝当天选择计划，周五晚上过 0 点后是周六。
 - 可选在正式提醒前 30 分钟收到一次预提醒。点“知道了”保留正式提醒，点“今晚暂停”会跳过同一晚的正式提醒。也可关闭提示音。升级后沿用已有就寝时间，预提醒默认关闭。

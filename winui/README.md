@@ -1,6 +1,6 @@
 # WinUI 3 版本
 
-使用 C#、XAML 和 Windows App SDK。当前采用未打包、x64、自包含发布，支持本地提醒、小时与分钟选择、延后及响应记录。
+应用使用 C#、XAML 和 Windows App SDK，面向 Windows x64，支持就寝提醒、延后及响应记录。便携版自带 .NET 11 运行时和 Windows App SDK 组件。安装版也附带 Windows App SDK 组件，首次运行需要系统已安装 .NET 11 x64 运行时。
 
 ## 构建
 
