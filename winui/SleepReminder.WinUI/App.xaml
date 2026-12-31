@@ -1,0 +1,22 @@
+<Application
+    x:Class="SleepReminder.WinUI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+            </ResourceDictionary.MergedDictionaries>
+            <x:Double x:Key="ReadingSize">16</x:Double>
+            <Style TargetType="TextBlock" BasedOn="{StaticResource BodyTextBlockStyle}">
+                <Setter Property="FontSize" Value="{StaticResource ReadingSize}" />
+            </Style>
+            <Style TargetType="Button" BasedOn="{StaticResource DefaultButtonStyle}">
+                <Setter Property="FontSize" Value="{StaticResource ReadingSize}" />
+            </Style>
+            <Style x:Key="PrimaryAction" TargetType="Button" BasedOn="{StaticResource AccentButtonStyle}">
+                <Setter Property="FontSize" Value="{StaticResource ReadingSize}" />
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
