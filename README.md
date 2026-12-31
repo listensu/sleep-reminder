@@ -56,3 +56,7 @@
 ```
 
 相关资料见 [WinUI 说明](winui/README.md) 和 [共享核心](dotnet/README.md)。
+
+## 许可证
+
+本项目源代码采用 [GNU 通用公共许可证第 3 版](LICENSE)（SPDX：`GPL-3.0-only`）。第三方依赖和字体各自适用其许可证。
